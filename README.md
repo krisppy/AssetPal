@@ -13,7 +13,7 @@ Browse PBR texture sets, HDRIs, 3D meshes, and native `.blend` libraries with in
 - **Autodesk 3ds Max** (`2022 – 2027+`) — Native Qt bridge dialog (`PhysicalMaterial`, `Normal_Bump`, HDRI environment)
 
 > **Get AssetPal:** Commercial Windows installer (`.exe` / `.msi`) + all 5 DCC bridges & local MCP server included in one Unified Edition.
-> - **Gumroad:** *(link coming soon — [pkrisppy.gumroad.com](https://pkrisppy.gumroad.com))*
+> - **Gumroad:** **[Get AssetPal on Gumroad](https://pkrisppy.gumroad.com/l/hqkxok)**
 > - **Superhive:** *(link coming soon)*
 >
 > *This repository is the official showcase, documentation, and release-check hub for AssetPal. No source code or paid installer binaries are hosted here.*
