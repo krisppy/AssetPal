@@ -73,6 +73,13 @@ All 5 bridges listen on `http://127.0.0.1:47821` and use **pure Python standard 
 
 ## Changelog
 
+### `v1.1.0` (2026-12-29) — Google Filament PBR Preview Engine
+- **New default 3D viewer powered by Google Filament `v1.82.0` (Web/WASM)** with real IBL lighting, improved metallic/leather/normal response, and full `gltfio` support (external `.bin` & texture resolution).
+- **2 built-in Studio IBL presets (`LR` Lightroom / `GRG` Parking Garage)** with instant switching.
+- **Look-dev controls:** Background toggle (`SKY` / `BG` dark Cinema Slate `#03080a`), tone-mapper switcher (`ACES` / `Filmic` / `Reinhard` / `Linear`), optional auto-spin turntable toggle, EV exposure slider, UV tiling slider, and PBR channel isolation (`Final` / `Base` / `Rough` / `Metal` / `Norm`).
+- **`3JS | FLM` engine toggle** in the Inspector preview header (persisted; raw `.hdr`/`.exr` domes automatically use Three.js).
+- Improved large 16-bit PNG decoding with mipmaps for fast, alias-free material previews.
+
 ### `v1.0.0` (2026-12-22) — Initial Unified Release
 - Unified Windows release with **all 5 DCC bridges** (Blender, Maya, Cinema 4D, Houdini, 3ds Max) included.
 - Live-verified across **Blender 5.3**, **Cinema 4D + Redshift**, **Houdini**, **Maya 2027 (Arnold)**, and **3ds Max 2027**.
